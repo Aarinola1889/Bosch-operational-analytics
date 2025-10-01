@@ -1,4 +1,4 @@
-# Bosch Demand Forecasting Model Redevelopment
+# Bosch operational analytics
 
 ## 📋 Project Overview
 Redevelopment of Bosch Corporation's demand forecasting models with a Model Performance Monitoring (MPM) framework to address model decay and improve operational efficiency.
@@ -14,7 +14,7 @@ Redevelopment of Bosch Corporation's demand forecasting models with a Model Perf
 - **Monitoring**: Custom MPM Framework
 
 ## 📊 Project Structure
-bosch-demand-forecasting/
+bosch-operational-analytics/
 ├── notebooks/ # Jupyter notebooks for analysis & training
 ├── deployment/ # Flask API and model files
 ├── data/ # Synthetic Bosch operational data
